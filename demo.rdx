@@ -1,0 +1,69 @@
+let A = 20
+let B = 40
+let C = A + B * B
+
+try
+    C = C / 0
+catch
+    display "Error: Division by zero attempted but not allowed."
+end
+
+display "The result is "
+display C
+
+func greet()
+    display "Hello Welcome to redax"
+end
+
+func car()
+    let i = 20
+    while i > 1
+        display "Redax is the best "
+        pass
+        i = i - 1
+    end -- END WHILE LOOP
+end -- END FUNC
+
+let i = 1
+while i < 10
+    display "I Love Redax"
+    if i == 6
+        --greet()
+    end
+    i = i + 1
+end
+
+greet()
+
+car()
+
+display "Person class declared"
+
+class Counter
+    let value = 0
+
+    func init(start)
+        this.value = start
+    end
+
+    func set()
+        this.value = this.value + 1
+    end
+
+    func get()
+        return this.value
+    end
+
+    func addNum(a, b)
+        this.value = this.value + a
+        this.value = this.value + b
+        display "Result is :" this.value
+    end
+end
+
+let c = new Counter(10)
+let b = new Counter(20)
+c.set()
+c.addNum(7, 8)
+b.addNum(7, 8)
+display c.get()
