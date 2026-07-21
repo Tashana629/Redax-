@@ -398,6 +398,7 @@ as shown above.
 |---|---|
 | Python 3 | Implementation language |
 | PLY (Python Lex-Yacc) | Lexer and LALR(1) parser generation |
+| Github | Repository hosting|
 
 ---
 
@@ -418,6 +419,10 @@ Redax/
 ```
 
 ---
+
+## GitHub and Cloud Deployment
+
+- **GitHub Repository:**https://github.com/Tashana629/Redax-.git
 
 ## Educational Purpose
 
